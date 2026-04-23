@@ -1,0 +1,6 @@
+streamlit
+vaderSentiment
+transformers
+torch --extra-index-url https://download.pytorch.org/whl/cpu
+pytesseract
+pillow
